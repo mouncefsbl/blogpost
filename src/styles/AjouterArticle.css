@@ -1,0 +1,132 @@
+/* AjouterArticle.css */
+
+.form-section {
+  max-width: 700px;
+  margin: 50px auto;
+  padding: 40px 30px;
+  background-color: #ffffff;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+  border-radius: 12px;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.form-title {
+  text-align: center;
+  font-size: 2rem;
+  color: #222;
+  margin-bottom: 30px;
+}
+
+.back-link {
+  display: inline-block;
+  margin-bottom: 20px;
+  color: #007bff;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.back-link i {
+  margin-right: 8px;
+}
+
+.back-link:hover {
+  text-decoration: underline;
+}
+
+label.fw-bold {
+  color: #333;
+  margin-bottom: 8px;
+}
+
+.form-control {
+  padding: 12px;
+  font-size: 1rem;
+  border-radius: 8px;
+  border: 1px solid #ced4da;
+  transition: all 0.3s ease;
+}
+
+.form-control:focus {
+  border-color: #007bff;
+  box-shadow: 0 0 0 3px rgba(0, 123, 255, 0.2);
+}
+
+.myBtn {
+  background-color: #007bff;
+  color: white;
+  border: none;
+  padding: 10px 30px;
+  font-size: 1.1rem;
+  border-radius: 8px;
+  transition: background-color 0.3s ease, transform 0.2s;
+}
+
+.myBtn:hover {
+  background-color: #0056b3;
+  transform: scale(1.05);
+}
+
+.btn-pulse {
+  animation: pulse 1.5s infinite;
+}
+
+@keyframes pulse {
+  0% {
+    box-shadow: 0 0 0 0 rgba(0, 123, 255, 0.5);
+  }
+  70% {
+    box-shadow: 0 0 0 10px rgba(0, 123, 255, 0);
+  }
+  100% {
+    box-shadow: 0 0 0 0 rgba(0, 123, 255, 0);
+  }
+}
+
+/* Responsive */
+@media screen and (max-width: 600px) {
+  .form-section {
+    padding: 25px 15px;
+  }
+
+  .form-title {
+    font-size: 1.5rem;
+  }
+
+  .myBtn {
+    width: 100%;
+  }
+
+  .text-end {
+    text-align: center !important;
+  }
+}
+.MyBtn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 16px;
+  background-color: #007bff;
+  color:white;
+  border-radius: 8px;
+  text-decoration: none;
+  font-weight: 500;
+  font-size: 1rem;
+  border: none;
+  transition: background-color 0.3s ease, transform 0.2s ease;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.MyBtn i {
+  font-size: 1rem;
+  transition: transform 0.3s ease;
+}
+
+.MyBtn:hover {
+  background-color: #0056b3;
+  transform: translateY(-2px);
+}
+
+.MyBtn:active {
+  transform: scale(0.98);
+}
+
